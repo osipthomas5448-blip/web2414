@@ -1,0 +1,59 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Terms &amp; Conditions — Leafline Co.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Raleway:wght@300;400;500;600;700" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+<nav class="nav" id="mainNav">
+  <div class="container nav__inner">
+    <a href="index.html" class="nav__logo">Leaf<span>line</span></a>
+    <div class="nav__links"><a href="index.html" class="nav__link" data-page="index.html">Home</a><a href="about.html" class="nav__link" data-page="about.html">About</a><a href="services.html" class="nav__link" data-page="services.html">Services</a><a href="blog.html" class="nav__link" data-page="blog.html">Blog</a><a href="contact.html" class="nav__link" data-page="contact.html">Contact</a></div>
+    <button class="btn btn--forest nav__cta" data-modal="lead" data-context="Get a Free Consultation">Free Consult</button>
+    <button class="nav__burger" id="navBurger" aria-label="Open menu"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+<div class="nav__mobile" id="mobileNav"><button class="nav__mobile-close" id="mobileClose">✕</button><a href="index.html" class="nav__link">Home</a><a href="about.html" class="nav__link">About</a><a href="services.html" class="nav__link">Services</a><a href="blog.html" class="nav__link">Blog</a><a href="contact.html" class="nav__link">Contact</a><button class="btn btn--forest" data-modal="lead" data-context="Get a Free Consultation" style="margin-top:1rem;width:100%;justify-content:center">Free Consultation</button></div>
+
+<section class="page-hero" style="padding:5rem 0 3rem">
+  <div class="container page-hero__inner">
+    <h1 class="page-hero__title">Terms &amp; Conditions</h1>
+    <p class="page-hero__sub">Last updated: March 25, 2026</p>
+  </div>
+</section>
+
+<section class="section" style="background:var(--white)">
+  <div class="container legal-content">
+    <p>Please read these Terms and Conditions carefully before using the leafline.site website or engaging Leafline Co. for landscaping services. By accessing our website or requesting services, you agree to be bound by these terms.</p>
+    <h2>Use of This Website</h2>
+    <p>This website is provided for informational purposes related to landscaping and garden design services offered by Leafline Co. You agree to use the site only for lawful purposes and not to interfere with its operation or other users' experience.</p>
+    <h2>Service Agreements</h2>
+    <p>Engagement of landscaping services is governed by a separate written service agreement provided before work begins. That agreement specifies scope, pricing, timelines, and warranty terms. Nothing on this website constitutes a binding contract for services.</p>
+    <h2>Estimates and Pricing</h2>
+    <p>Prices and plan ranges listed on this website are indicative only. Final pricing is determined following a physical site assessment and provided in a detailed written proposal. All proposals must be signed by both parties before work begins.</p>
+    <h2>Plant Guarantees</h2>
+    <p>Our 2-year plant guarantee applies only to plants installed under a signed service agreement that includes the applicable guarantee term. The guarantee does not cover damage from events outside our control, including extreme weather, drought, flooding, vandalism, animal damage, or failure to follow our maintenance recommendations.</p>
+    <h2>Intellectual Property</h2>
+    <p>All website content — including text, images, logos, and design — is the property of Leafline Co. or its licensors. You may not reproduce or distribute our content without prior written permission.</p>
+    <h2>Limitation of Liability</h2>
+    <p>To the fullest extent permitted by law, Leafline Co. shall not be liable for any indirect, incidental, or consequential damages arising from use of this website or reliance on its content. Our liability for any claim related to our services shall not exceed the amount paid for the specific service giving rise to the claim.</p>
+    <h2>Governing Law</h2>
+    <p>These Terms are governed by the laws of the State of Oregon. Any disputes shall be subject to the exclusive jurisdiction of the courts of Multnomah County, Oregon.</p>
+    <h2>Changes to These Terms</h2>
+    <p>We may modify these Terms at any time. Updated terms will be posted here with a revised date. Continued use of the website after changes constitutes acceptance.</p>
+    <h2>Contact Us</h2>
+    <ul><li>Email: <a href="mailto:hello@leafline.site">hello@leafline.site</a></li><li>Phone: <a href="tel:5038426190">(503) 842-6190</a></li><li>Address: 2847 SE Division St, Suite 12, Portland, OR 97202</li></ul>
+  </div>
+</section>
+
+<footer class="footer"><div class="container"><div class="footer__bottom" style="border-top:1px solid rgba(255,255,255,0.08);padding-top:1.5rem"><p class="footer__copy">© 2026 Leafline Co. All rights reserved.</p><div class="footer__legal"><a href="privacy-policy.html" class="footer__legal-link">Privacy Policy</a><a href="terms-conditions.html" class="footer__legal-link">Terms & Conditions</a><a href="disclaimer.html" class="footer__legal-link">Disclaimer</a></div></div></div></footer>
+<div class="modal-overlay" id="leadModal"><div class="modal"><button class="modal__close" id="modalClose">✕</button><div id="formContent"><div class="modal__icon">🌿</div><h2 class="modal__title" id="modalTitle">Get a Free Consultation</h2><p class="modal__sub">Schedule your free on-site garden consultation within 48 hours.</p><form id="leadForm" novalidate><div class="form-group"><label for="formName">Full Name *</label><input type="text" id="formName" placeholder="Jane Smith" required /></div><div class="form-group"><label for="formEmail">Email Address *</label><input type="email" id="formEmail" placeholder="jane@example.com" required /></div><div class="form-group"><label for="formPhone">Phone Number *</label><input type="tel" id="formPhone" placeholder="(805) 000-0000" required /></div><div class="form-group"><label for="formMessage">Tell us about your project</label><textarea id="formMessage" placeholder="Garden size, goals, timeline..."></textarea></div><label class="form-consent"><input type="checkbox" id="formConsent" required /> I agree to the <a href="privacy-policy.html" target="_blank">Privacy Policy</a> and <a href="terms-conditions.html" target="_blank">Terms &amp; Conditions</a>.</label><button type="submit" class="btn btn--forest btn--lg" style="width:100%;justify-content:center">Book My Free Consultation →</button></form></div><div class="success-message" id="successMessage"><div class="success-message__icon">🌱</div><h3 class="success-message__title">We'll Be in Touch!</h3><p class="success-message__text">Expect a call within one business day.</p></div></div></div></div>
+<div class="cookie-banner" id="cookieBanner"><div class="cookie-banner__inner"><p class="cookie-banner__text">We use cookies to improve your experience. See our <a href="privacy-policy.html">Privacy Policy</a>.</p><div class="cookie-banner__actions"><button class="cookie-btn cookie-btn--decline" id="cookieDecline">Decline</button><button class="cookie-btn cookie-btn--accept" id="cookieAccept">Accept Cookies</button></div></div></div>
+<script src="js/script.js"></script>
+</body>
+</html>
